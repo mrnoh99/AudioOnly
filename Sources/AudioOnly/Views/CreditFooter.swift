@@ -10,7 +10,7 @@ enum AppInfo {
     }
 
     static var credit: String {
-        "Developed by JaiSung NOH MD 2026. version \(version) build \(build)"
+        "Developed by JaiSung NOH MD., 2026 ver. \(version) build \(build)"
     }
 }
 
